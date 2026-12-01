@@ -7,6 +7,8 @@
 # trimmed to its first lines. Structure only: tag names, classes, a short
 # list of structural attributes, and the lengths of text. No titles, names
 # or addresses.
+# Checked 2026-12-01: taken in a signed-in session, and holds no names, titles,
+# addresses or account details (Longboard's CLAUDE.md, rule 10).
 
 #### first page
 html.global.sbar.forced-color-adjust-none.longboard-no-pointer
