@@ -4,7 +4,7 @@
 
 1. In Longboard, open the site and choose "Save page outline" in the menu.
    The file is written to the `diagnostics` folder of Longboard's data
-   folder (`~/.config/Longboard` on Linux).
+   folder (Settings' first page in Longboard says where it is).
 2. Create `profiles/<main-domain>/` (for example `profiles/example.com/`).
 3. Copy `template/profile.json` into it as `profile.json` and fill it in from
    what the outline shows. Delete the keys you do not use.
