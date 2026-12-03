@@ -1,0 +1,27 @@
+{
+  "longboard": 1,
+  "id": "disneyplus",
+  "name": "Disney+",
+  "version": "1.0.0",
+  "authors": [
+    "AndrewGBest"
+  ],
+  "licence": "CC0-1.0",
+  "match": {
+    "hosts": [
+      "disneyplus.com",
+      "*.disneyplus.com"
+    ]
+  },
+  "focus": {
+    "scrollPrevious": [
+      "button[data-testid=\"arrow-left\"]"
+    ],
+    "scrollNext": [
+      "button[data-testid=\"arrow-right\"]"
+    ]
+  },
+  "evidence": {
+    "outline": "outline.txt"
+  }
+}

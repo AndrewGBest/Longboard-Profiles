@@ -1,0 +1,61 @@
+# Page outlines that back profile.json: every selector in the profile is shown here.
+# Captured by Longboard's "Save page outline" from the live website's home page
+# on 2026-12-03, signed in, then trimmed to the parts that hold the arrows.
+# An outline holds structure only: tag names, classes, a short list of
+# structural attributes, and the lengths of text and of withheld attributes.
+# Lines starting with "#" are notes; a line starting with "####" begins the
+# outline of one page.
+# Checked 2026-12-03: taken in a signed-in session, and holds no names, titles,
+# addresses or account details (Longboard's CLAUDE.md, rule 10).
+
+#### home-hero
+# The big carousel at the top of the home page: its "left arrow" and "right arrow"
+# buttons. Ancestors kept; slides, dots and everything else cut.
+html.longboard-no-pointer
+  body._19kpu640
+    div#root
+      div.basj101
+        div#dplus-app-element
+          div._1fpj5so0.r3t2ih24z.r3t2ih25n.r3t2ih26z
+            main._1fpj5so3.r3t2ih1bz
+              div#:id.x8kqcf0._1fxq7pa0[data-testid="explore-immersive-view"][aria-labelledby:45]
+                div._13d2pn91.basj102._13d2pn90.r3t2ih24z.r3t2ih25n.r3t2ih26z.r3t2ihqb.r3t2ihda
+                  div
+                    div#:id._8vuruf0
+                      div[data-testid="set"]
+                        section[data-testid="set-section"]
+                          div.p52g5ya.p52g5y9.r3t2ih24z.r3t2ih25n.r3t2ih26z.r3t2ih27z.p52g5y4[role="region"]
+                            button.gxngkg1.gxngkg0.r3t2ih24z.r3t2ih25n.r3t2ih285.r3t2ih27h.r3t2ih26n.r3t2ih1lz.r3t2ih4p.r3t2ihd2.r3t2ihcw.r3t2ihcb._1ybwwsf[aria-label:10][data-testid="arrow-left"]
+                              svg.gxngkg7.gxngkg6.r3t2ih26n[aria-hidden="true"][role="img"]
+                              div.p52g5y2.p52g5y1.p52g5y0.r3t2ihc6.r3t2ih26n
+                            button.gxngkg1.gxngkg0.r3t2ih24z.r3t2ih25n.r3t2ih285.r3t2ih27h.r3t2ih26n.r3t2ih1lz.r3t2ih4p.r3t2ihd2.r3t2ihcw.r3t2ihcb._1ybwwsf[aria-label:11][data-testid="arrow-right"]
+                              svg.gxngkg7.gxngkg6.r3t2ih26n[aria-hidden="true"][role="img"]
+                              div.p52g5y3.p52g5y1.p52g5y0.r3t2ihc6.r3t2ih26n
+
+#### home-row
+# One row of cards on the home page: its "left arrow" (marked disabled while the
+# row is at its start), the first two cards (their contents cut) and its
+# "right arrow". Ancestors kept; the other cards and the other rows cut.
+html.longboard-no-pointer
+  body._19kpu640
+    div#root
+      div.basj101
+        div#dplus-app-element
+          div._1fpj5so0.r3t2ih24z.r3t2ih25n.r3t2ih26z
+            main._1fpj5so3.r3t2ih1bz
+              div#:id.x8kqcf0._1fxq7pa0[data-testid="explore-immersive-view"][aria-labelledby:45]
+                div._13d2pn91.basj102._13d2pn90.r3t2ih24z.r3t2ih25n.r3t2ih26z.r3t2ihqb.r3t2ihda
+                  div
+                    div#:id._8vuruf0
+                      div[data-testid="set"]
+                        section[data-testid="set-section"]
+                          div.msxlbd7.msxlbd6.r3t2ih26z
+                            button.gxngkg1.gxngkg0.r3t2ih24z.r3t2ih25n.r3t2ih285.r3t2ih27h.r3t2ih26n.r3t2ih1lz.r3t2ih4p.r3t2ihd2.r3t2ihcw.r3t2ihcb._1ybwwsf[aria-label:10][data-testid="arrow-left"][aria-disabled="true"]
+                              svg.gxngkg7.gxngkg6.r3t2ih26n.msxlbd2[aria-hidden="true"][role="img"]
+                            div#:id.msxlbd9.msxlbd8.r3t2ih24z.au01mh0[data-testid="set-shelf"]
+                              div.msxlbdc._1ybwwsf3[data-testid="set-shelf-item"][role="group"][aria-hidden="false"]
+                                a._180kkgi1.stueet1._180kkgi0.r3t2iho5.r3t2ihst.r3t2ihxh.r3t2ih125.r3t2ih26z.r3t2ihbp.r3t2ihcw[data-testid="set-item"][aria-label:120][aria-disabled="false"][tabindex="0"][href:51]
+                              div.msxlbdc._1ybwwsf3[data-testid="set-shelf-item"][role="group"][aria-hidden="false"]
+                                a._180kkgi1.stueet1._180kkgi0.r3t2iho5.r3t2ihst.r3t2ihxh.r3t2ih125.r3t2ih26z.r3t2ihbp.r3t2ihcw[data-testid="set-item"][aria-label:118][aria-disabled="false"][tabindex="0"][href:51]
+                            button.gxngkg1.gxngkg0.r3t2ih24z.r3t2ih25n.r3t2ih285.r3t2ih27h.r3t2ih26n.r3t2ih1lz.r3t2ih4p.r3t2ihd2.r3t2ihcw.r3t2ihcb._1ybwwsf[aria-label:11][data-testid="arrow-right"][aria-disabled="false"]
+                              svg.gxngkg7.gxngkg6.r3t2ih26n.msxlbd2[aria-hidden="true"][role="img"]

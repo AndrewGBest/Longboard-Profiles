@@ -2,6 +2,17 @@
   "longboard-index": 1,
   "profiles": [
     {
+      "id": "disneyplus",
+      "name": "Disney+",
+      "version": "1.0.0",
+      "hosts": [
+        "disneyplus.com",
+        "*.disneyplus.com"
+      ],
+      "path": "profiles/disneyplus.com/profile.json",
+      "sha256": "317ff4c511ff3b2ed1c51a6c2a89cafc21522473e119fb87fca128afab6010b6"
+    },
+    {
       "id": "spotify-web-player",
       "name": "Spotify web player",
       "version": "1.1.0",
