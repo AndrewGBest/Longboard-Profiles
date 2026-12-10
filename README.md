@@ -3,6 +3,10 @@
 Shared website profiles for [Longboard](https://github.com/AndrewGBest/Longboard),
 the web browser for TVs, plus the list of verified sites.
 
+Part of [Crumpet](https://github.com/OnCrumpet): Longboard is becoming Crumpet Browser,
+and this repository moved here from `AndrewGBest/Longboard-Profiles`. Longboard reads
+the list at either address.
+
 **Status: early.** A handful of profiles so far (see `profiles/`), each
 written from an outline of the live site. Longboard is released and fetches
 this catalogue at most once a day, so what is merged here reaches people's
