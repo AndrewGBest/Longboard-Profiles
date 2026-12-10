@@ -1,6 +1,6 @@
 # Longboard Profiles
 
-Shared website profiles for [Longboard](https://github.com/AndrewGBest/Longboard),
+Shared website profiles for [Longboard](https://github.com/OnCrumpet/Crumpet-Browser),
 the web browser for TVs, plus the list of verified sites.
 
 Part of [Crumpet](https://github.com/OnCrumpet): Longboard is becoming Crumpet Browser,
@@ -28,7 +28,7 @@ are. A profile is for the finishing touches.
 A profile is data, not a program. It says where things are on one website so
 Longboard's highlight moves sensibly. It cannot run code. The format is
 described in
-[PROFILES.md](https://github.com/AndrewGBest/Longboard/blob/main/docs/PROFILES.md).
+[PROFILES.md](https://github.com/OnCrumpet/Crumpet-Browser/blob/main/docs/PROFILES.md).
 
 ## Adding or fixing something
 

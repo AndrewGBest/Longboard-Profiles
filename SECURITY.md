@@ -7,4 +7,4 @@ risk, please report it privately:
 [open a private advisory](https://github.com/OnCrumpet/Crumpet-Browser-Profiles/security/advisories/new).
 
 Problems in Longboard itself go to
-[its security policy](https://github.com/AndrewGBest/Longboard/blob/main/SECURITY.md).
+[its security policy](https://github.com/OnCrumpet/Crumpet-Browser/blob/main/SECURITY.md).
