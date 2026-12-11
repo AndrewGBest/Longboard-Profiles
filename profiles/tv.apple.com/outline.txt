@@ -7,7 +7,7 @@
 # No titles, names, addresses or account details. Lines starting with "#" are
 # notes; a line starting with "####" begins the outline of one page.
 # Checked 2026-12-01: taken in a signed-in session, and holds no names, titles,
-# addresses or account details (Longboard's CLAUDE.md, rule 10).
+# addresses or account details (Crumpet Browser's CLAUDE.md, rule 10).
 
 #### channel-shelf
 # Live site, signed out, a channel page in the Canadian storefront, 2026-11-17. One shelf, trimmed: the first card shown, one lazy placeholder, both arrows.

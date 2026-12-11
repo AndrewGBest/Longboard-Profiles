@@ -2,13 +2,13 @@
 # outline is here to show what the page is: the layout the site gives
 # browsers on TVs (one top bar, element ids nav-guide, nav-home, nav-search,
 # nav-notifications; no side bar), in which every control is a real button.
-# Captured with Longboard's "Save page outline" from the live website's
+# Captured with Crumpet Browser's "Save page outline" from the live website's
 # first page, signed in, on 2026-11-23, with this profile in use, then
 # trimmed to its first lines. Structure only: tag names, classes, a short
 # list of structural attributes, and the lengths of text. No titles, names
 # or addresses.
 # Checked 2026-12-01: taken in a signed-in session, and holds no names, titles,
-# addresses or account details (Longboard's CLAUDE.md, rule 10).
+# addresses or account details (Crumpet Browser's CLAUDE.md, rule 10).
 
 #### first page
 html.global.sbar.forced-color-adjust-none.longboard-no-pointer

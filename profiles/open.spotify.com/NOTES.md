@@ -1,9 +1,9 @@
 # Spotify web player
 
-Written on 2026-11-20 after a test run of Longboard over 49 sites with a
+Written on 2026-11-20 after a test run of Crumpet Browser over 49 sites with a
 person's accounts signed in. It is the one site of those where a profile did
 something the general rules could not: the site is an app of panes laid out
-taller than the 960x540 page Longboard usually draws, with the page's own
+taller than the 960x540 page Crumpet Browser usually draws, with the page's own
 scrolling shut off, so its player bar sat below the bottom of the screen.
 
 Independent work. Not affiliated with, endorsed by or supported by Spotify.
@@ -22,7 +22,7 @@ The site's name is used only to say which website this file is for.
 There is no `player` or `guard` section: nothing about them has been captured
 in an outline, so nothing is said (no guesses). The panel on the right that
 shows what is playing exists only when signed in; outlines from a signed-in
-session are not committed, so the profile says nothing about it and Longboard
+session are not committed, so the profile says nothing about it and Crumpet Browser
 works it out by itself.
 
 ## Evidence
@@ -31,7 +31,7 @@ works it out by itself.
 
 ## What was tested
 
-By script only, with Longboard 0.3.12's code at a 1920x1080 window, on
+By script only, with Crumpet Browser 0.3.12's code at a 1920x1080 window, on
 2026-11-20:
 
 - Signed out, in a new data folder: the app fits; the first press lands in
@@ -43,6 +43,6 @@ By script only, with Longboard 0.3.12's code at a 1920x1080 window, on
 **Not tested:** by a person with a remote; playing anything; the search
 results page; any other page of the app. The notice about cookies: from profile
 1.1.0 its close button is named as `dismiss` (shown in the outline, added
-2026-11-23), so Back closes it, and from Longboard 0.3.26 the highlight
+2026-11-23), so Back closes it, and from Crumpet Browser 0.3.26 the highlight
 starts on it while it is showing. Tried signed out on 2026-11-23: the
 first press landed on the X, OK closed it, and so did Back.

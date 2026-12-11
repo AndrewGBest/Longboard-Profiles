@@ -1,12 +1,12 @@
 # Page outlines that back profile.json: every selector in the profile is shown here.
-# Captured by Longboard's "Save page outline" from the live website's home page
+# Captured by Crumpet Browser's "Save page outline" from the live website's home page
 # on 2026-12-03, signed in, then trimmed to the parts that hold the arrows.
 # An outline holds structure only: tag names, classes, a short list of
 # structural attributes, and the lengths of text and of withheld attributes.
 # Lines starting with "#" are notes; a line starting with "####" begins the
 # outline of one page.
 # Checked 2026-12-03: taken in a signed-in session, and holds no names, titles,
-# addresses or account details (Longboard's CLAUDE.md, rule 10).
+# addresses or account details (Crumpet Browser's CLAUDE.md, rule 10).
 
 #### home-hero
 # The big carousel at the top of the home page: its "left arrow" and "right arrow"

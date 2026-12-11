@@ -2,9 +2,9 @@
 
 ## A profile
 
-1. In Longboard, open the site and choose "Save page outline" in the menu.
-   The file is written to the `diagnostics` folder of Longboard's data
-   folder (Settings' first page in Longboard says where it is).
+1. In Crumpet Browser, open the site and choose "Save page outline" in the menu.
+   The file is written to the `diagnostics` folder of Crumpet Browser's data
+   folder (Settings' first page in Crumpet Browser says where it is).
 2. Create `profiles/<main-domain>/` (for example `profiles/example.com/`).
 3. Copy `template/profile.json` into it as `profile.json` and fill it in from
    what the outline shows. Delete the keys you do not use.
@@ -18,7 +18,7 @@ What reviewers look for:
 
 - every selector appears in the outline. No guesses;
 - the outline holds structure only: no text, names, links or account details;
-- the site still works in Longboard's generic mode without the profile;
+- the site still works in Crumpet Browser's generic mode without the profile;
 - nothing is copied from the site: no artwork, text or code;
 - one profile per site. To improve an existing one, edit it and raise its
   version.
@@ -32,7 +32,7 @@ the reviewer.
 ## A verified site
 
 `verified-sites.json` lists websites whose advertising a person has reviewed
-and found not to be malicious. On these, Longboard starts with ad blocking
+and found not to be malicious. On these, Crumpet Browser starts with ad blocking
 off. To propose one, add an entry in alphabetical order with your GitHub name
 and the date, and say in the pull request what you looked at.
 

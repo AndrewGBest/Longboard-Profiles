@@ -2,7 +2,7 @@
 
 Written on 2026-11-21 at the owner's request: the site has an app made for
 TVs at its `/tv` address, and gives it only to devices that say they are a
-TV. Longboard is a TV browser, so for those pages it says so.
+TV. Crumpet Browser is a TV browser, so for those pages it says so.
 
 Independent work. Not affiliated with, endorsed by or supported by Google or
 YouTube. The site's name is used only to say which website this file is for.
@@ -14,16 +14,16 @@ YouTube. The site's name is used only to say which website this file is for.
 | `match.hosts`, `match.paths` | The site's `/tv` address and nothing else. These are the pages the TV statement and the remote hand-over apply to. Other sites of the same company (its music site, its sign-in pages) are other hosts and are not touched |
 | `view.entry` | `/tv`: every address of the site is opened at the TV app instead of the ordinary site. Found necessary on the live site: told it is a TV, the ordinary addresses still serve the ordinary site |
 | `view.carry` | `["v"]`: a link to one video keeps its video. Tried on the live site: the TV app opened at `/tv?v=<id>` plays it. No other parameter was tried, so no other is listed |
-| `view.device` | `"tv"`: for these pages Longboard adds to its usual identity that it is Longboard running as a TV, and leaves the remote to the site's app (arrows, OK, media keys, and Back as Escape or Backspace) |
+| `view.device` | `"tv"`: for these pages Crumpet Browser adds to its usual identity that it is Crumpet Browser running as a TV, and leaves the remote to the site's app (arrows, OK, media keys, and Back as Escape or Backspace) |
 
-The words Longboard uses are set in Longboard, not here (its Hard rule 3).
-From Longboard 0.3.24 it tells these pages what a TV says: the engine TV
+The words Crumpet Browser uses are set in Crumpet Browser, not here (its Hard rule 3).
+From Crumpet Browser 0.3.24 it tells these pages what a TV says: the engine TV
 apps run on, then itself as the device, `Longboard_TV_<chip>_<year>/<version>
-(Longboard, <system>)`. That engine is not Longboard's; its owner decided on
-2026-11-23 that Longboard may say so where it is measured to make the site
+(Crumpet Browser, <system>)`. That engine is not Crumpet Browser's; its owner decided on
+2026-11-23 that Crumpet Browser may say so where it is measured to make the site
 better, and here it was: the site serves its first tier instead of its
-third, with page animation. Before 0.3.24 Longboard said its real engine
-and `Longboard_TV/<version> (Longboard, <system>)`, and got the TV app
+third, with page animation. Before 0.3.24 Crumpet Browser said its real engine
+and `Longboard_TV/<version> (Crumpet Browser, <system>)`, and got the TV app
 without previews or animation. No other maker's TV or console is named, and
 the profile cannot change any of it.
 
@@ -33,7 +33,7 @@ Go to the site, by any address: it opens in the TV app. A link to one video
 opens that video there. To have the ordinary site, switch the profile off
 for it: the menu, "This page", "Use this site's profile".
 
-Needs Longboard 0.3.15 or newer. Older versions refuse a profile with a key
+Needs Crumpet Browser 0.3.15 or newer. Older versions refuse a profile with a key
 they do not know and carry on without it.
 
 ## Evidence
@@ -44,13 +44,13 @@ served is the TV app.
 
 ## What was tested
 
-By script, 2026-11-21, with Longboard 0.3.13's code:
+By script, 2026-11-21, with Crumpet Browser 0.3.13's code:
 
 - The TV app is served and starts, where without the profile the address
   gives a "not for this device" page.
 - The page's scripts and its requests are told the same identity; the
   ordinary site in the same run is told the usual one.
-- The arrows reach the app untouched and Longboard draws no highlight.
+- The arrows reach the app untouched and Crumpet Browser draws no highlight.
 - The plain address, with and without `www`, lands on the TV app; a search
   address opens the ordinary search page with the usual identity (0.3.14's code).
 
@@ -58,22 +58,22 @@ By script, 2026-11-21, with Longboard 0.3.13's code:
   a short link to a video lands on the TV app and that video plays; Back
   leaves the player for the app's start page; the arrows move among the
   videos there. A search address lands on the app's start (1.2.0, with
-  Longboard 0.3.15's code).
+  Crumpet Browser 0.3.15's code).
 
-- Back, 2026-11-25, as a guest, with the code that became Longboard
+- Back, 2026-11-25, as a guest, with the code that became Crumpet Browser
   0.3.29: with a remote's Back key, from a video to its list, to the side
   list, to the app's first screen, and once more out of the app to
-  Longboard's Home. Before 0.3.29 a Back that was not the Escape or
+  Crumpet Browser's Home. Before 0.3.29 a Back that was not the Escape or
   Backspace key went through the page's history, which the app adds to
   each time a video is left, and opened the videos watched again.
 
 **Not tested:** signing in (the app does it with a code on another device,
-and a scripted run of Longboard never presses sign-up controls), the app's
+and a scripted run of Crumpet Browser never presses sign-up controls), the app's
 search and its own keyboard, Back while signed in, and anything by a
 person with a remote.
 
 ## Risk
 
 The site's terms may reserve this interface for its own apps and certified
-devices, and it may stop serving it to Longboard at any time. If it does,
+devices, and it may stop serving it to Crumpet Browser at any time. If it does,
 the profile does nothing and the ordinary site is still there.

@@ -1,9 +1,9 @@
 // Checks every profile and the verified-sites list. No dependencies.
 // Exit code 1 and a list of problems if anything is wrong.
 //
-// The format is defined by Longboard (src/shared/profile.ts in its
+// The format is defined by Crumpet Browser (src/shared/profile.ts in its
 // repository); this is the same set of rules written again so this
-// repository needs nothing installed. If the two disagree, Longboard's is
+// repository needs nothing installed. If the two disagree, Crumpet Browser's is
 // right: it is what decides whether a profile is used.
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { join } from 'node:path';
@@ -79,7 +79,7 @@ export function checkProfile(p, where, { template = false } = {}) {
     if (p.view.carry !== undefined && !(Array.isArray(p.view.carry) && p.view.carry.length > 0 && p.view.carry.length <= 10 && p.view.carry.every((n) => typeof n === 'string' && /^[A-Za-z0-9_-]{1,30}$/.test(n)) && p.view.entry !== undefined)) fail(where, '"view.carry" must be a short list of plain parameter names, and needs "view.entry"');
     // A plain path on the site itself: never another site, never a query.
     if (p.view.entry !== undefined && !(typeof p.view.entry === 'string' && p.view.entry.length <= 200 && /^\/[A-Za-z0-9._~\-/]*$/.test(p.view.entry) && !p.view.entry.startsWith('//') && p.view.entry !== '/')) fail(where, '"view.entry" must be a plain path on the site, such as "/tv"');
-    // One word. A profile never carries what Longboard calls itself (Longboard's Hard rule 3).
+    // One word. A profile never carries what Crumpet Browser calls itself (Crumpet Browser's Hard rule 3).
     if (p.view.device !== undefined && p.view.device !== 'tv' && p.view.device !== 'tv-browser') fail(where, '"view.device" can only be "tv" or "tv-browser"');
     if (p.view.canvas !== undefined && !/^\d{3,4}x\d{3,4}$/.test(p.view.canvas)) fail(where, '"view.canvas" must look like 960x540');
     const sm = p.view.safeMargin;

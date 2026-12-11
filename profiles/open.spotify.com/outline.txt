@@ -1,5 +1,5 @@
 # Page outline that backs profile.json: every selector in the profile is shown here.
-# Captured with Longboard's "Save page outline" from the live website, signed
+# Captured with Crumpet Browser's "Save page outline" from the live website, signed
 # out, on 2026-11-20, then trimmed. An outline holds structure only: tag names,
 # classes, a short list of structural attributes, and the lengths of text and
 # of withheld attributes. No titles, names, addresses or account details.

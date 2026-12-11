@@ -10,7 +10,7 @@ The site's name is used only to say which website this file is for.
 
 On the home page every row of cards, and the big carousel at the top, has a
 "left arrow" and a "right arrow" button: tall strips 56 pixels wide at the
-row's ends, the left one lying over the edge of the first card. Longboard's
+row's ends, the left one lying over the edge of the first card. Crumpet Browser's
 generic mode took them for ordinary stops, so Down from the carousel landed
 on the row's left arrow and not on its first card. While a row is at its
 start the site marks its left arrow disabled (`aria-disabled="true"`), so
@@ -23,7 +23,7 @@ pressing it did nothing.
 | `match.hosts` | The site, with and without `www`. Nothing else of the company's |
 | `focus.scrollPrevious`, `focus.scrollNext` | The rows' and the carousel's own arrows. Never highlighted; pressed for the person when Left or Right runs out. A disabled arrow is never pressed |
 
-Nothing else: the rest of the site is driven by Longboard's generic mode.
+Nothing else: the rest of the site is driven by Crumpet Browser's generic mode.
 
 ## Evidence
 
@@ -33,7 +33,7 @@ names, titles, addresses or account details.
 
 ## What was tested
 
-By script, with Longboard 0.3.36's code, signed in (the owner signed in
+By script, with Crumpet Browser 0.3.36's code, signed in (the owner signed in
 himself on 2026-11-22), the profile placed in the data folder's own
 `profiles` folder, on 2026-12-03:
 

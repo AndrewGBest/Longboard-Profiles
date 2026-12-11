@@ -1,7 +1,7 @@
 # Page outline that backs profile.json. The profile names no elements; the
 # outline is here to show what the page is: the site's own app for TVs
 # (elements named ytlr-*), which moves its own mark (class zylon-focus).
-# Captured with Longboard's "Save page outline" from the live website's /tv
+# Captured with Crumpet Browser's "Save page outline" from the live website's /tv
 # address, signed out, on 2026-11-21, with this profile in use, then trimmed
 # to its first lines. Structure only: tag names, classes, a short list of
 # structural attributes, and the lengths of text. No titles, names or addresses.

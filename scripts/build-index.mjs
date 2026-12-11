@@ -1,5 +1,5 @@
 // Writes index.json at the top of the repository: every profile with the
-// checksum of its file, plus the verified-sites list. Longboard downloads
+// checksum of its file, plus the verified-sites list. Crumpet Browser downloads
 // this one file, then each profile it lists, and checks each against its
 // checksum. With --check nothing is written: the script fails if index.json
 // is not what it would write, so a stale index cannot be merged.

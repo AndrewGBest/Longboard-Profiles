@@ -2,7 +2,7 @@
 
 **Site**
 
-**Tested on** (device, remote or controller, Longboard version, date)
+**Tested on** (device, remote or controller, Crumpet Browser version, date)
 
 - [ ] `npm run check` passes
 - [ ] Every selector appears in `outline.json`

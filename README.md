@@ -1,18 +1,18 @@
-# Longboard Profiles
+# Crumpet Browser Profiles
 
-Shared website profiles for [Longboard](https://github.com/OnCrumpet/Crumpet-Browser),
+Shared website profiles for [Crumpet Browser](https://github.com/OnCrumpet/Crumpet-Browser),
 the web browser for TVs, plus the list of verified sites.
 
-Part of [Crumpet](https://github.com/OnCrumpet): Longboard is becoming Crumpet Browser,
-and this repository moved here from `AndrewGBest/Longboard-Profiles`. Longboard reads
+Part of [Crumpet](https://github.com/OnCrumpet): Crumpet Browser is becoming Crumpet Browser,
+and this repository moved here from `AndrewGBest/Longboard-Profiles`. Crumpet Browser reads
 the list at either address.
 
 **Status: early.** A handful of profiles so far (see `profiles/`), each
-written from an outline of the live site. Longboard is released and fetches
+written from an outline of the live site. Crumpet Browser is released and fetches
 this catalogue at most once a day, so what is merged here reaches people's
 TVs within a day. The format (version 1) may still gain keys.
 
-Most sites need no profile: Longboard's generic mode drives them as they
+Most sites need no profile: Crumpet Browser's generic mode drives them as they
 are. A profile is for the finishing touches.
 
 ## What is here
@@ -20,13 +20,13 @@ are. A profile is for the finishing touches.
 | Path | What |
 |---|---|
 | `profiles/<domain>/` | One folder per website: `profile.json`, `outline.txt` (the evidence), `NOTES.md` (what was tested) |
-| `index.json` | Built from the above by `npm run index`: every profile with the checksum of its file, plus the verified sites. This is the file Longboard downloads, at most once a day; it then fetches each profile listed and checks it against its checksum |
-| `verified-sites.json` | Websites a person has reviewed and found to carry non-malicious advertising. Longboard starts with ad blocking off on these; the person can still switch it on |
+| `index.json` | Built from the above by `npm run index`: every profile with the checksum of its file, plus the verified sites. This is the file Crumpet Browser downloads, at most once a day; it then fetches each profile listed and checks it against its checksum |
+| `verified-sites.json` | Websites a person has reviewed and found to carry non-malicious advertising. Crumpet Browser starts with ad blocking off on these; the person can still switch it on |
 | `template/profile.json` | Copy this to start a profile |
 | `scripts/` | The checks that run on every pull request, and the index builder |
 
 A profile is data, not a program. It says where things are on one website so
-Longboard's highlight moves sensibly. It cannot run code. The format is
+Crumpet Browser's highlight moves sensibly. It cannot run code. The format is
 described in
 [PROFILES.md](https://github.com/OnCrumpet/Crumpet-Browser/blob/main/docs/PROFILES.md).
 
