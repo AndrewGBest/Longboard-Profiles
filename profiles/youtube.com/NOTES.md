@@ -27,6 +27,10 @@ and `Longboard_TV/<version> (Crumpet Browser, <system>)`, and got the TV app
 without previews or animation. No other maker's TV or console is named, and
 the profile cannot change any of it.
 
+Longboard became Crumpet Browser at 0.4.0, and the words changed with the name:
+`CrumpetBrowser_TV_<chip>_<year>/<version> (CrumpetBrowser, <system>)`. [The site has
+not been measured again with the new words.]
+
 ## How to use it
 
 Go to the site, by any address: it opens in the TV app. A link to one video

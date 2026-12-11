@@ -3,9 +3,9 @@
 Shared website profiles for [Crumpet Browser](https://github.com/OnCrumpet/Crumpet-Browser),
 the web browser for TVs, plus the list of verified sites.
 
-Part of [Crumpet](https://github.com/OnCrumpet): Crumpet Browser is becoming Crumpet Browser,
-and this repository moved here from `AndrewGBest/Longboard-Profiles`. Crumpet Browser reads
-the list at either address.
+Part of [Crumpet](https://github.com/OnCrumpet). Crumpet Browser was called Longboard until
+0.4.0, and this repository moved here from `AndrewGBest/Longboard-Profiles`; a Longboard
+still in use reads the list at the old address, which GitHub sends on here.
 
 **Status: early.** A handful of profiles so far (see `profiles/`), each
 written from an outline of the live site. Crumpet Browser is released and fetches
